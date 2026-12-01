@@ -1,10 +1,18 @@
 namespace Acc {
-  entity Access_token;
+  entity Access_token = {
+    aud: String,
+    exp: Long,
+    iat: Long,
+    iss: TrustedIssuer,
+    jti?: String,
+    nbf?: Long,
+    scope?: Set<String>
+  };
 
   entity TrustedIssuer;
 }
 
-namespace Acme {
+namespace Accmme {
   entity Access_token;
 
   entity TrustedIssuer;
