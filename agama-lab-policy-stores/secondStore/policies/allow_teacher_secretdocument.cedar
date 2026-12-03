@@ -2,8 +2,8 @@
 permit(
   principal is Jans::User,
   action,
-  resource is Jans::SecretDocument
-) 
+  resource is Jans::Document
+)
 when {
   principal has userinfo_token &&
   principal.userinfo_token has role &&
