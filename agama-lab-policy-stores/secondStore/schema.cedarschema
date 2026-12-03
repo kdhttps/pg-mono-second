@@ -44,6 +44,8 @@ namespace Jans {
     url: Url
   };
 
+  entity Document;
+
   entity HTTP_Request = {
     header: {
       Accept?: String
