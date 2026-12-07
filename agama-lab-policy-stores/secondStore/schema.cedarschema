@@ -115,6 +115,10 @@ namespace Jans {
     validated_at?: Long
   } tags Set<String>;
 
+  entity test = {
+    testAtt: Bool
+  };
+
   action "Compare" appliesTo {
     principal: [User, Workload],
     resource: [Application],
