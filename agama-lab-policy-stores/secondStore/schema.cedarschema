@@ -175,7 +175,7 @@ namespace Jans {
 
   action "Read" appliesTo {
     principal: [User, Workload],
-    resource: [Application, Document],
+    resource: [Application, SecretDocument],
     context: Context
   };
 
