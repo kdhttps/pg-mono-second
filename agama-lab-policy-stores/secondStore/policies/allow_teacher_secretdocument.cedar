@@ -2,7 +2,7 @@
 permit(
   principal is Jans::User,
   action,
-  resource is Jans::Document
+  resource is Jans::SecretDocument
 )
 when {
   principal has userinfo_token &&
