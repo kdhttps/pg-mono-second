@@ -57,7 +57,7 @@ namespace Jans {
     nbf?: Long,
     scope?: Set<String>,
     token_type?: String,
-    validated_at?: String
+    validated_at?: Long
   } tags Set<String>;
 
   entity Application = {
