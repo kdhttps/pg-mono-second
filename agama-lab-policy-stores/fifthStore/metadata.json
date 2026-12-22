@@ -1,0 +1,12 @@
+{
+    "policy_store_spec_version": 2,
+    "cedar_version": "4.9.0",
+    "policy_store": {
+        "id": "38d15cc0df0ef910084ad50eeb5401b874db4d9e8d0a",
+        "name": "fifthStore",
+        "description": "",
+        "version": "0.0.0",
+        "created_date": "2026-12-22T11:53:48.407076+00:00",
+        "updated_date": "2026-12-22T11:53:48.407076+00:00"
+    }
+}
